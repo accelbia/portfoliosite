@@ -1,0 +1,21 @@
+{
+    "name": "Supriya Kumari Portfolio",
+    "short_name": "Supriya Kumari",
+    "description": "A portfolio",
+    "icons": [
+        {
+            "src": "icons/icon-light.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/icon-dark.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ],
+    "display": "standalone",
+    "start_url": "/"
+}

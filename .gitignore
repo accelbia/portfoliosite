@@ -30,7 +30,6 @@ package-lock.json
 coverage/
 
 # Ignore the public directory if you're using it for static files but don't want to commit
-/public/
 
 # Ignore build or production folder (if you have one)
 /build/
